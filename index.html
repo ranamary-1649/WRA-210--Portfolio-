@@ -1,136 +1,379 @@
+
 <!DOCTYPE html>
-<html lang ="en">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content ="Your Portfolio Site">
-    <meta name=""keywords" content="UX, PW, content creator">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Maryam Rana | Portfolio</title>
+    <title>Maryam Rana Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Jomolhari&family=Josefin+Slab:wght@400;600&display=swap"
+          rel="stylesheet">
+
     <link rel="stylesheet" href="210portfolio.css">
 </head>
 
 <body>
-    <!--Header-->
+
+    <!-- Header -->
     <header>
-        <h1>Maryam Rana</h1>
-        
+
+        <h1 id="my-name">Maryam Rana</h1>
+
         <nav>
-            <ul>
-                <li><a href="#introduction">About Me</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <a href="#about">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
         </nav>
+
     </header>
 
- <!-- SECTION 1: ABOUT ME -->
-    <section id="about">
 
-        <h2>About Me</h2>
+    <main>
 
-        <div class="about-container">
+        <!-- Home Section -->
+        <section id="home">
 
-            <div class="photo-box">
-                <p>My Photo</p>
+            <div class="welcome-text">
+
+                <h2>
+                    Computer Science &amp; <br>
+                    Graphic Design Student
+                </h2>
+
+                <a href="#projects" class="project-button">
+                    View My Projects
+                </a>
+
             </div>
 
-            <div class="bio-box">
-                <h3>Computer Science & Graphic Design Student</h3>
-
-                <ul>
-                    <li>
-                        Focus: Computer Science and Graphic Design
-                    </li>
-
-                    <li>
-                        Currently Learning: How to combine
-                        creativity with technology
-                    </li>
-
-                    <li>
-                        Fun Fact: I'm always exploring
-                        new ways to be creative
-                    </li>
-                </ul>
-            </div>
-
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- SECTION 2: PROJECTS -->
-    <section id="projects">
+        <!-- About Me Section -->
+        <section id="about">
 
-        <h2>My Projects</h2>
+            <h2>About Me</h2>
 
-        <div class="project-container">
+            <div class="about-container">
 
-            <div class="project-box">
-                <h3>Project 1</h3>
-                <p>Project image goes here</p>
-            </div>
+                <!-- My Photo -->
+                <div class="photo-box">
 
-            <div class="project-box">
-                <h3>Project 2</h3>
-                <p>Project image goes here</p>
-            </div>
+                    <img src="maryam-photo.jpeg"
+                         alt="Maryam Rana surrounded by leaves">
 
-            <div class="project-box">
-                <h3>Project 3</h3>
-                <p>Project image goes here</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- SECTION 3: SKILLS, EXPERIENCE, RESUME -->
-    <section id="skills">
-
-        <div class="skills-container">
-
-            <div class="left-column">
-
-                <div class="skills-box">
-                    <h2>My Skills</h2>
-                    <p>My skills will go here.</p>
                 </div>
 
-                <div class="experience-box">
-                    <h2>Experience</h2>
-                    <p>My experience will go here.</p>
+
+                <!-- About Me Description -->
+                <div class="bio-box">
+
+                    <p>
+                        Hi! My name is Maryam Rana, and I'm currently
+                        a student at Michigan State University
+                        majoring in Computer Science with a minor
+                        in Graphic Design. I've always been
+                        interested in both technology and art,
+                        which is why I wanted to study something
+                        that involves both. I enjoy learning
+                        how things work, exploring new ideas,
+                        and being able to use my creativity
+                        in different ways.
+                    </p>
+
+                    <p>
+                        One thing I like about Computer Science
+                        is that there's always something new to
+                        learn, especially when it comes to
+                        programming and understanding how
+                        technology works. I've also always
+                        enjoyed art and design, whether it's
+                        drawing, painting, or creating things
+                        digitally. I enjoy using Adobe programs
+                        like Photoshop and Illustrator to
+                        experiment with different colors,
+                        styles, and designs. I like that both
+                        subjects allow me to learn and create
+                        in different ways.
+                    </p>
+
+                    <p>
+                        Outside of school, I enjoy hobbies like
+                        drawing, painting, crafting, and making
+                        jewelry. I also love trying out new
+                        hobbies, even if it's something I've
+                        never done before, because I enjoy
+                        learning new things and seeing what
+                        I can make. I'm still exploring what
+                        I want to do in the future and finding
+                        new ways to combine creativity with
+                        technology.
+                    </p>
+
                 </div>
 
             </div>
 
-            <div class="resume-box">
-                <h2>Resume</h2>
-                <p>My resume will go here.</p>
+        </section>
+
+
+        <!-- My Projects Section -->
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+                <!-- Project 1 -->
+                <div class="project-box">
+
+                    <h3>Wildlife of Pakistan: 2027 Calendar</h3>
+
+                    <p>
+                        For this project, I created a 2027
+                        calendar for a graphic design class
+                        I took during the spring semester.
+                        I used Adobe Photoshop and Illustrator
+                        to create illustrations of different
+                        animals found in Pakistan. I also
+                        included the animals' names in Urdu
+                        and used traditional Pakistani patterns
+                        in the backgrounds. I tried to choose
+                        colors and designs that matched the
+                        different months of the year. I wanted
+                        to combine my culture with my creativity
+                        while making a calendar that was
+                        colorful and unique.
+                    </p>
+
+                    <a href="PakistaniWildlifeCalendar.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Full Calendar
+                    </a>
+
+                    <a href="CalendarIllustrations.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Calendar Illustrations
+                    </a>
+
+                </div>
+
+
+                <!-- Project 2 -->
+                <div class="project-box">
+
+                    <h3>The Girl in the Mosque</h3>
+
+                    <p>
+                        I created this artwork in 2024 during
+                        my senior year of high school for a
+                        project about culture and religion.
+                        I used Adobe Photoshop to draw a girl
+                        sitting inside a mosque reading the
+                        Holy Quran. This is one of my favorite
+                        pieces because I was able to include
+                        something meaningful to me in my artwork.
+                        One of my teachers saw the finished piece
+                        and decided to buy it, which made it
+                        even more special. It was the first
+                        time someone purchased my art, and
+                        it's a memory I'll always remember.
+                    </p>
+
+                    <a href="TheGirlInTheMosque.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View My Project
+                    </a>
+
+                </div>
+
+
+                <!-- Project 3 -->
+                <div class="project-box">
+
+                    <h3>Humanity First - Animated Logo</h3>
+
+                    <p>
+                        For this project, I had to choose a
+                        nonprofit organization and create my
+                        own version of its logo for a class
+                        I took last spring semester.
+                        I chose Humanity First and used Adobe
+                        After Effects to animate my design.
+
+                        This was my first time creating an
+                        animated logo and using After Effects,
+                        so I learned a lot while making it.
+                        Even though it was a small project,
+                        I was really proud of how it turned
+                        out, and I had a lot of fun creating it.
+                    </p>
+
+                    <a href="RanaM_AnimatedLogo_1.mp4"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View My Animation
+                    </a>
+
+                </div>
+
             </div>
 
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- SECTION 4: CONTACT -->
-    <section id="contact">
+        <!-- Skills, Experience, and Resume Section -->
+        <section id="skills">
 
-        <h2>Contact Me</h2>
+            <div class="skills-container">
 
-        <p>My contact information will go here.</p>
+                <div class="left-column">
 
-    </section>
+                    <!-- My Skills -->
+                    <div class="skills-box">
+
+                        <h2>My Skills</h2>
+
+                        <h3>Design &amp; Creative</h3>
+
+                        <p>
+                            Adobe Creative Cloud, Figma, Canva,
+                            Affinity, Miro, Drawing, Painting,
+                            Jewelry Design
+                        </p>
+
+                        <h3>Technical &amp; Productivity</h3>
+
+                        <p>
+                            Visual Studio Code, Microsoft 365,
+                            Google Slides, EZTitles
+                        </p>
+
+                        <h3>Professional Skills</h3>
+
+                        <p>
+                            Communication, Teamwork, Organization,
+                            Customer Service, Attention to Detail
+                        </p>
+
+                    </div>
 
 
-    <!-- FOOTER -->
+                    <!-- My Experience -->
+                    <div class="experience-box">
+
+                        <h2>My Experience</h2>
+
+                        <h3>Design &amp; Community Volunteer</h3>
+                        <p>2024 - Present</p>
+                        <p>
+                            Created flyers, posters, banners,
+                            and presentations for community events.
+                        </p>
+
+                        <h3>Subtitling &amp; Translation Volunteer</h3>
+                        <p>MTA International - July 2026</p>
+                        <p>
+                            Used EZTitles to edit subtitles
+                            for video content.
+                        </p>
+
+                        <h3>Stock Associate / Brand Representative</h3>
+                        <p>Hollister - September 2023 to Present</p>
+                        <p>
+                            Helped customers, organized merchandise,
+                            and worked with team members.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Resume Box -->
+                <div class="resume-box">
+
+                    <h2>My Resume</h2>
+
+                    <p>
+                        You can view my full resume to learn
+                        more about my education, skills,
+                        and work experience.
+                    </p>
+
+                    <a href="Maryam Rana Resume (1).pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="resume-button">
+                        View My Resume
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <p>
+                Phone Number: 248-826-3997
+            </p>
+
+            <p>
+                Email: Maryamr1649@gmail.com
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
     <footer>
         <p>Maryam Rana | Portfolio</p>
     </footer>
+
+
+    <!-- JavaScript for My Name -->
+    <script>
+
+        let name = "Maryam Rana";
+        let i = 0;
+
+        document.getElementById("my-name").textContent = "";
+
+        function writeName() {
+
+            if (i < name.length) {
+
+                document.getElementById("my-name").textContent += name[i];
+
+                i++;
+
+                setTimeout(writeName, 200);
+            }
+
+        }
+
+        writeName();
+
+    </script>
 
 </body>
 </html>

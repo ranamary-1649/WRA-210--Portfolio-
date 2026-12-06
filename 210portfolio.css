@@ -1,34 +1,352 @@
-/* Maryam Rana CSS for 210 portfolio */
-#about-section {
 
-  background-color: #f8fafc;
+/* Maryam Rana - WRA 210 Portfolio */
 
-  border: 2px solid #cbd5e1;
 
-  border-radius: 8px;
+/* Main Website */
 
-  padding: 16px 24px;
-
-  max-width: 400px;
-
-  margin: 20px auto;
-
-  font-family: sans-serif;
-
+body {
+    background-color: #E7E3DB;
+    color: #211713;
+    font-family: "Josefin Slab", serif;
+    font-weight: 600;
+    margin: 0;
 }
 
-/* Style specific inline text elements using Class selector */
 
-.highlight {
+/* Headings */
 
-  background-color: #e0e7ff;
+h1, h2, h3 {
+    font-family: "Jomolhari", serif;
+    color: #211713;
+    font-weight: bold;
+    margin-top: 0;
+}
 
-  color: #3730a3;
 
-  font-weight: bold;
+/* Header */
 
-  padding: 2px 6px;
+header {
+    background-color: #D5CCBF;
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 40px;
+}
 
-  border-radius: 4px;
+header h1 {
+    font-size: 32px;
+    margin: 0;
+    padding-right: 25px;
+    border-right: 2px solid black;
+    min-width: 230px;
+}
+
+
+/* Navigation */
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin-right: 25px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* Home Section */
+
+#home {
+    background-color: #D5CCBF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 40px;
+    gap: 30px;
+}
+
+.welcome-text {
+    width: 60%;
+}
+
+.welcome-text h2 {
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.4;
+    margin-bottom: 35px;
+}
+
+
+/* View My Projects Button */
+
+.project-button {
+    display: inline-block;
+    background-color: #F0DDD6;
+    color: black;
+    text-decoration: none;
+    padding: 18px 35px;
+    font-size: 24px;
+    border-radius: 12px;
+}
+
+.project-button:hover {
+    background-color: #F2C4B8;
+}
+
+
+/* All Sections */
+
+section {
+    padding: 40px;
+    border-bottom: 2px solid #D5CCBF;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+
+/* About Me */
+
+.about-container {
+    display: flex;
+    gap: 30px;
+}
+
+.photo-box {
+    background-color: #F0DDD6;
+    border: 2px solid #A89C91;
+    width: 25%;
+    min-height: 250px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+
+/* About Me Photo */
+
+.photo-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+
+/* About Me Description */
+
+.bio-box {
+    background-color: #F0DDD6;
+    border: 2px solid #A89C91;
+    width: 75%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.bio-box p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.bio-box p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* My Projects - Side by Side */
+
+.project-container {
+    display: flex;
+    gap: 20px;
+}
+
+.project-box {
+    background-color: #D5CCBF;
+    border: 2px solid black;
+    width: 33.33%;
+    padding: 20px;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.project-box p {
+    line-height: 1.6;
+}
+
+
+/* Project PDF and Video Buttons */
+
+.project-link {
+    display: inline-block;
+    background-color: #F0DDD6;
+    color: black;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+    margin: 8px;
+}
+
+.project-link:hover {
+    background-color: #F2C4B8;
+}
+
+
+/* Skills and Experience */
+
+.skills-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.left-column {
+    width: 65%;
+}
+
+.skills-box,
+.experience-box {
+    background-color: #F0DDD6;
+    border: 2px solid #A89C91;
+    padding: 20px;
+}
+
+.skills-box {
+    margin-bottom: 20px;
+}
+
+.skills-box h3,
+.experience-box h3 {
+    margin-bottom: 5px;
+}
+
+.skills-box p,
+.experience-box p {
+    margin-bottom: 20px;
+}
+
+
+/* Resume Box */
+
+.resume-box {
+    background-color: #D5CCBF;
+    border: 2px solid black;
+    width: 30%;
+    height: 250px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.resume-box h2 {
+    margin-bottom: 10px;
+}
+
+.resume-box p {
+    margin-bottom: 20px;
+}
+
+
+/* View My Resume Button */
+
+.resume-button {
+    display: inline-block;
+    background-color: #F0DDD6;
+    color: #302A27;
+    text-decoration: none;
+    padding: 12px 20px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.resume-button:hover {
+    background-color: #F2C4B8;
+}
+
+
+/* Contact */
+
+#contact {
+    background-color: #D5CCBF;
+    text-align: center;
+}
+
+#contact a {
+    color: #302A27;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Small Screens */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header h1 {
+        border-right: none;
+        padding-right: 0;
+        min-width: 0;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #home {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .welcome-text {
+        width: 100%;
+    }
+
+    .welcome-text h2 {
+        font-size: 30px;
+    }
+
+    .about-container,
+    .project-container,
+    .skills-container {
+        flex-direction: column;
+    }
+
+    .photo-box,
+    .bio-box,
+    .project-box,
+    .left-column,
+    .resume-box {
+        width: 100%;
+    }
+
+    section {
+        padding: 20px;
+    }
 
 }
